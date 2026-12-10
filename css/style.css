@@ -1971,3 +1971,28 @@ text-decoration: none;
     margin-top: 15px;
     text-decoration: underline;
 }
+/* Crisp text logo (replaces blurry mynamelogo.png) */
+.text-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "DM Sans", "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 1;
+    letter-spacing: -0.5px;
+    color: #C9F31D;
+    white-space: nowrap;
+}
+.text-logo i {
+    font-size: 0.9em;
+}
+.text-logo span {
+    color: #ffffff;
+    font-weight: 500;
+}
+@media only screen and (max-width: 575px) {
+    .text-logo {
+        font-size: 26px;
+    }
+}
